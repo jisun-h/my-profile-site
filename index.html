@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny - 백엔드 개발자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/custom.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f97316',
+                        secondary: '#ea580c',
+                        dark: '#1a1a1a',
+                        'dark-card': '#2a2a2a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-dark/95 backdrop-blur-md border-b border-primary/20 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="text-3xl font-bold">
+                    <span class="text-white">Sunny</span><span class="text-primary">.</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-lg text-gray-300 hover:text-primary transition-colors">홈</a>
+                    <a href="#about" class="nav-link text-lg text-gray-300 hover:text-primary transition-colors">소개</a>
+                    <a href="#skills" class="nav-link text-lg text-gray-300 hover:text-primary transition-colors">기술</a>
+                    <a href="#projects" class="nav-link text-lg text-gray-300 hover:text-primary transition-colors">프로젝트</a>
+                    <a href="#contact" class="nav-link text-lg text-gray-300 hover:text-primary transition-colors">연락처</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-4 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-20 w-20 h-20 bg-primary/20 rounded-lg rotate-45 animate-float"></div>
+        <div class="absolute bottom-32 left-10 w-16 h-16 bg-primary/30 rounded-lg rotate-12 animate-float-delayed"></div>
+        <div class="absolute top-1/3 right-1/4 w-12 h-12 bg-primary/10 rounded-lg -rotate-12 animate-float"></div>
+
+        <!-- Social Icons -->
+        <div class="fixed left-8 top-1/2 -translate-y-1/2 flex flex-col gap-6 z-40">
+            <a href="https://github.com/sunny" target="_blank" class="text-gray-400 hover:text-primary transition-colors">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="mailto:sunny@example.com" class="text-gray-400 hover:text-primary transition-colors">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/></svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+        </div>
+
+        <!-- Main Content Card -->
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="bg-dark-card border-4 border-primary rounded-3xl p-12 md:p-16 shadow-2xl fade-in relative">
+                <div class="max-w-3xl">
+                    <p class="text-gray-400 text-sm mb-4 flex items-center gap-2">
+                        <span class="w-8 h-px bg-primary"></span>
+                        Hello
+                    </p>
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        I'm <span class="text-primary">Sunny</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-300 mb-8">
+                        백엔드 개발자 based in Korea.
+                    </p>
+                    <p class="text-lg text-gray-400 mb-10 max-w-2xl">
+                        Kotlin과 Spring Boot를 활용하여 안정적이고 확장 가능한 서버 애플리케이션을 개발합니다.
+                    </p>
+                    <a href="#projects" class="inline-block px-8 py-4 bg-primary text-white rounded-lg hover:bg-secondary transition-all hover:scale-105 shadow-lg font-medium">
+                        Learn more
+                    </a>
+                </div>
+
+                <!-- Scroll Down Indicator -->
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-primary/50 hover:text-primary transition-colors cursor-pointer">
+                    <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-dark">
+        <div class="max-w-5xl mx-auto fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                About <span class="text-primary">Me</span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="bg-dark-card border-2 border-primary/30 rounded-2xl h-80 flex items-center justify-center text-6xl hover:border-primary transition-all duration-300 shadow-lg shadow-primary/10">
+                        👨‍💻
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-primary">백엔드 개발자</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Kotlin과 Spring Boot를 주력으로 사용하며, 효율적이고 안정적인 서버 애플리케이션 개발에 관심이 많습니다.
+                    </p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        RESTful API 설계, 마이크로서비스 아키텍처, 데이터베이스 최적화 등 백엔드 전반에 걸쳐 경험을 쌓고 있습니다.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        깔끔한 코드와 효율적인 시스템 설계를 추구하며, 지속적인 학습과 성장을 중요하게 생각합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 bg-dark">
+        <div class="max-w-5xl mx-auto fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Tech <span class="text-primary">Stack</span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Kotlin -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">🔷</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">Kotlin</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        주력 프로그래밍 언어로 모던하고 간결한 코드 작성
+                    </p>
+                </div>
+
+                <!-- Spring Boot -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">🍃</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">Spring Boot</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        엔터프라이즈급 애플리케이션 개발을 위한 프레임워크
+                    </p>
+                </div>
+
+                <!-- Database -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">🗄️</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">Database</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        PostgreSQL, MySQL 등 관계형 데이터베이스 설계 및 최적화
+                    </p>
+                </div>
+
+                <!-- REST API -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">🔌</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">REST API</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        RESTful API 설계 및 개발 경험
+                    </p>
+                </div>
+
+                <!-- JPA/Hibernate -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">📊</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">JPA/Hibernate</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        ORM을 활용한 효율적인 데이터 관리
+                    </p>
+                </div>
+
+                <!-- Git -->
+                <div class="bg-dark-card border-2 border-primary/20 p-8 rounded-xl hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-2 group">
+                    <div class="text-5xl mb-4 text-center group-hover:scale-110 transition-transform">📦</div>
+                    <h3 class="text-xl font-semibold text-center mb-3 text-white">Git</h3>
+                    <p class="text-gray-400 text-center text-sm">
+                        버전 관리 및 협업 도구 활용
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 bg-dark">
+        <div class="max-w-6xl mx-auto fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                My <span class="text-primary">Projects</span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-dark-card border-2 border-primary/20 rounded-xl hover:border-primary transition-all duration-300 overflow-hidden group hover:shadow-2xl hover:shadow-primary/20">
+                    <div class="h-48 bg-gradient-to-br from-primary/20 to-primary/40 flex items-center justify-center text-6xl backdrop-blur">
+                        🚀
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-primary transition-colors">RESTful API 서버</h3>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            Spring Boot와 Kotlin을 활용하여 구축한 RESTful API 서버입니다. JWT 인증, CRUD 기능, 에러 핸들링 등을 포함합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Kotlin</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Spring Boot</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">PostgreSQL</span>
+                        </div>
+                        <a href="https://github.com/sunny" target="_blank" class="inline-flex items-center text-primary hover:text-secondary transition-colors text-sm font-medium">
+                            GitHub에서 보기 →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-dark-card border-2 border-primary/20 rounded-xl hover:border-primary transition-all duration-300 overflow-hidden group hover:shadow-2xl hover:shadow-primary/20">
+                    <div class="h-48 bg-gradient-to-br from-primary/20 to-primary/40 flex items-center justify-center text-6xl backdrop-blur">
+                        🔧
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-primary transition-colors">마이크로서비스 아키텍처</h3>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            Kotlin 기반의 마이크로서비스 프로젝트입니다. 서비스 간 통신, API Gateway, 로드 밸런싱 등을 구현했습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Kotlin</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Spring Cloud</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Docker</span>
+                        </div>
+                        <a href="https://github.com/sunny" target="_blank" class="inline-flex items-center text-primary hover:text-secondary transition-colors text-sm font-medium">
+                            GitHub에서 보기 →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-dark-card border-2 border-primary/20 rounded-xl hover:border-primary transition-all duration-300 overflow-hidden group hover:shadow-2xl hover:shadow-primary/20">
+                    <div class="h-48 bg-gradient-to-br from-primary/20 to-primary/40 flex items-center justify-center text-6xl backdrop-blur">
+                        📱
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-primary transition-colors">실시간 알림 시스템</h3>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            WebSocket을 활용한 실시간 알림 시스템입니다. 사용자 간 실시간 메시징과 푸시 알림 기능을 제공합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Kotlin</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">Spring Boot</span>
+                            <span class="px-3 py-1 bg-primary/20 text-primary rounded-full text-xs border border-primary/30">WebSocket</span>
+                        </div>
+                        <a href="https://github.com/sunny" target="_blank" class="inline-flex items-center text-primary hover:text-secondary transition-colors text-sm font-medium">
+                            GitHub에서 보기 →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-dark">
+        <div class="max-w-4xl mx-auto fade-in text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12">
+                Get in <span class="text-primary">Touch</span>
+            </h2>
+            <p class="text-xl text-gray-300 mb-12">
+                함께 일하고 싶으시거나 궁금한 점이 있으시다면 언제든지 연락주세요!
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="mailto:sunny@example.com" class="flex items-center justify-center gap-3 px-8 py-6 bg-dark-card border-2 border-primary/20 rounded-xl hover:border-primary transition-all hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-1 group">
+                    <span class="text-3xl group-hover:scale-110 transition-transform">📧</span>
+                    <div class="text-left">
+                        <div class="text-sm text-gray-400">Email</div>
+                        <div class="text-lg font-semibold text-white">sunny@example.com</div>
+                    </div>
+                </a>
+                <a href="https://github.com/sunny" target="_blank" class="flex items-center justify-center gap-3 px-8 py-6 bg-dark-card border-2 border-primary/20 rounded-xl hover:border-primary transition-all hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-1 group">
+                    <span class="text-3xl group-hover:scale-110 transition-transform">💻</span>
+                    <div class="text-left">
+                        <div class="text-sm text-gray-400">GitHub</div>
+                        <div class="text-lg font-semibold text-white">github.com/sunny</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark border-t border-primary/20 py-8 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-400">© 2026 <span class="text-primary">Sunny</span>. All rights reserved.</p>
+            <p class="text-gray-500 mt-2">Made with <span class="text-primary">❤️</span> using Tailwind CSS</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
